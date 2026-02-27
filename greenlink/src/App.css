@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4faf5;
+}
+
+.container {
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: white;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  color: #1f7a4c;
+}
+
+.nav-links button {
+  margin-left: 20px;
+  border: none;
+  background: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.nav-links button:hover {
+  color: green;
+}
+
+
+/* MAIN */
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 85vh;
+}
+
+/* LOGIN CARD */
+.login-box {
+  background: white;
+  padding: 40px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+}
+
+.role-buttons {
+  margin-top: 10px;
+}
+
+.role-buttons button {
+  margin-right: 10px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid green;
+  background: white;
+  cursor: pointer;
+}
+
+.role-buttons .active {
+  background: green;
+  color: white;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #0f5c37;
+}
+
+/* RIGHT SIDE */
+.illustration {
+  margin-left: 50px;
+  text-align: center;
+}
+
+.illustration img {
+  width: 180px;
+  margin-top: 20px;
+}
